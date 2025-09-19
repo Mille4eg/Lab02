@@ -1,0 +1,20 @@
++----------------------------+
+|          Person            |
++----------------------------+
+| - firstName : String       |
+| - lastName  : String       |
+| - id        : String       |
+| - title     : String       |
+| - yob       : int          |
++----------------------------+
+| + Person(id:String, firstName:String, lastName:String, title:String, yob:int)
+| + getFirstName() : String
+| + getLastName() : String
+| + getID() : String
+| + getTitle() : String
+| + getYOB() : int
+| + toString() : String
+| + toCSV() : String
+| + toXML() : String
+| + toJSON() : String
++----------------------------+
